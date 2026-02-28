@@ -45,6 +45,7 @@ Ou via terminal:
 ```bash
 qmake
 make
+```
 
 ---
 
@@ -73,7 +74,7 @@ This project was developed to practice:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - C++
 - Qt Framework
@@ -83,7 +84,7 @@ This project was developed to practice:
 
 ---
 
-## 📦 How to Build
+## How to Build
 
 1. Open the project in Qt Creator
 2. Configure the kit (MinGW or MSVC)
@@ -95,3 +96,4 @@ Or via terminal:
 ```bash
 qmake
 make
+
